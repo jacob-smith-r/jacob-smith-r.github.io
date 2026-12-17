@@ -42,9 +42,10 @@ page-layout: full
     <div class="jrs-paper">
       <span class="idx">02</span>
       <div>
-        <a class="ttl" href="papers/bank-runs.html">Private Mechanisms for Stopping Diamond-Dybvig Runs: Evidence from U.S. Newspapers, 1889–1929</a>
-        <div class="meta">with Daniel J. Smith</div>
+        <a class="ttl" href="papers/bank-runs.html">Community Mechanisms for Stopping Diamond-Dybvig Runs: Evidence from U.S. Newspapers, 1889–1929</a>
+        <div class="meta">with Daniel J. Smith · under review, <em>Financial History Review</em></div>
       </div>
+      <a class="jrs-tag" href="https://ssrn.com/abstract=5641472" target="_blank" rel="noopener">SSRN</a>
     </div>
     <div class="jrs-paper">
       <span class="idx">03</span>

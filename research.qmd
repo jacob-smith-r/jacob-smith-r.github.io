@@ -19,13 +19,13 @@ The Bottled-in-Bond Act of 1897 is conventionally remembered as one of America's
 
 [Download Paper (PDF)](Smith_Jacob_JMP.pdf){.btn .btn-outline-primary .btn-sm} [Summary & figures](papers/bottled-in-bond.qmd){.btn .btn-outline-primary .btn-sm}
 
-### Private Mechanisms for Stopping Diamond-Dybvig Runs: Evidence from U.S. Newspapers, 1889–1929
+### Community Mechanisms for Stopping Diamond-Dybvig Runs: Evidence from U.S. Newspapers, 1889–1929
 
-*with Daniel J. Smith*
+*with Daniel J. Smith* · Under review, *Financial History Review*
 
-Assembling a new dataset of 544 bank runs hand-coded from digitized newspapers, we document how localized runs were contained by a rich toolkit of private, market-based mechanisms, eight of them understudied. The evidence qualifies the standard case for deposit insurance and a fully developed lender of last resort.
+In the Diamond-Dybvig model, a sound bank has almost no way to stop a run, and that result is the standard argument for deposit insurance. Reading newspaper accounts of 837 bank runs between 1889 and 1929, we identify 36 mechanisms that banks and their communities used against them, from outside loans and published balance sheets to retailers taking passbooks as payment and cash stacked in view of the line. Most runs outside the major panics met at least one, often several together, and 58 percent ended with the bank still open.
 
-[Summary & figures](papers/bank-runs.qmd){.btn .btn-outline-primary .btn-sm} [Companion paper (SSRN)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5641472){.btn .btn-outline-primary .btn-sm}
+[Read on SSRN](https://ssrn.com/abstract=5641472){.btn .btn-outline-primary .btn-sm} [Summary & figures](papers/bank-runs.qmd){.btn .btn-outline-primary .btn-sm}
 
 ### Who Killed the Green Fairy? Temperance, Language, and Wine in the Swiss Absinthe Ban of 1908
 
